@@ -1,0 +1,15 @@
+{
+  "name": "Искушения Асмодея (локальная проверка)",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Локальная версия для проверки расширения перед публикацией.",
+  "author": "psaa00",
+  "icon": "http://localhost:5173/icon.svg",
+  "action": {
+    "title": "Искушения",
+    "icon": "http://localhost:5173/icon.svg",
+    "popover": "http://localhost:5173/index.html",
+    "width": 440,
+    "height": 720
+  }
+}

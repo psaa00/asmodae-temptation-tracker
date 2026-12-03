@@ -1,0 +1,15 @@
+{
+  "name": "Искушения Асмодея",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Личный счётчик искушений и общая панель порчи для мастера.",
+  "author": "Custom extension",
+  "icon": "/icon.svg",
+  "action": {
+    "title": "Искушения",
+    "icon": "/icon.svg",
+    "popover": "/index.html",
+    "width": 440,
+    "height": 720
+  }
+}
